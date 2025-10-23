@@ -1,0 +1,15 @@
+.container{
+    text-align: center;
+    margin-top:100px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container h{
+    color: blue;
+    font-size: 2.5rem;
+}
+
+.container p{
+    color: red;
+    font-size: 1.5rem;
+}
